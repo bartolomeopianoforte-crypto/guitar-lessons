@@ -125,6 +125,10 @@ section{padding:84px 0}
 .pack .btn{margin-top:auto}
 .save{background:var(--tile-soft);border-radius:14px;padding:12px 16px;font-size:.975rem;font-weight:500;color:var(--on-tile)}
 
+/* Clase semanal */
+.calcard{background:var(--card);border-radius:28px;padding:16px;max-width:880px;margin:0 auto}
+.calnote{color:var(--mute);font-size:.975rem;text-align:center;padding:16px 12px 8px;max-width:560px;margin:0 auto}
+
 /* Zoom */
 .zoom{max-width:880px;margin:32px auto 0;background:var(--card);border-radius:28px;padding:32px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
 .zoom h3{font-size:1.5rem;letter-spacing:-.022em}
@@ -194,7 +198,7 @@ footer a:hover{text-decoration:underline}
     <svg viewBox="0 0 22 30" aria-hidden="true"><path d="M11 1c3 0 5 2 5 5 0 2-1 3-1 5 0 1 1 2 3 4 2 3 1 8-2 10-3 2-7 2-10 0-3-2-4-7-2-10 2-2 3-3 3-4 0-2-1-3-1-5 0-3 2-5 5-5z" fill="var(--g1)"/><circle cx="11" cy="19" r="3" fill="var(--bg)"/></svg>
     Guitarra con Samuel
   </a>
-  <nav aria-label="Principal"><a href="#prueba">Clase de prueba</a><a href="#precios">Precios</a><a href="#libros">Libros</a><a href="#preguntas">Preguntas</a></nav>
+  <nav aria-label="Principal"><a href="#prueba">Clase de prueba</a><a href="#semanal">Clase semanal</a><a href="#precios">Precios</a><a href="#libros">Libros</a></nav>
   <a class="btn" href="#prueba">Reservar</a>
 </div></header>
 
@@ -246,6 +250,14 @@ footer a:hover{text-decoration:underline}
       <a class="btn" href="#" data-cal-link="clasesdeguitarraconsam/harish" data-cal-namespace="harish" data-cal-config='{"layout":"week_view","useSlotsViewOnSmallScreen":"true"}'>Agendar en el calendario</a>
       <a class="btn sec" data-wa="trial" href="https://wa.me/972539218966" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>Por WhatsApp</a>
     </div>
+  </div>
+</div></section>
+
+<section id="semanal"><div class="wrap">
+  <div class="sh"><h2>¿Ya tienes tu clase semanal?</h2><p>Esta agenda es para los alumnos que ya ven clases semanales con Samuel: elige el día y la hora de tu clase de esta semana y queda reservada al instante. Si aún no eres alumno, empieza por la clase de prueba.</p></div>
+  <div class="calcard">
+    <div style="width:100%;height:640px;overflow:scroll" id="my-cal-inline-harish"></div>
+    <p class="calnote">Elige tu hueco en el calendario. Recibirás la confirmación al instante y Samuel verá tu reserva. ¿Dudas o un cambio de última hora? Escríbele por WhatsApp.</p>
   </div>
 </div></section>
 
@@ -320,6 +332,7 @@ footer a:hover{text-decoration:underline}
     <details><summary>Soy principiante total, ¿es para mí?</summary><p>Sí. La mayoría de los alumnos empieza desde cero. En la primera clase aprendes a sujetar la guitarra y tocas tus primeros acordes.</p></details>
     <details><summary>¿Necesito tener mi propia guitarra?</summary><p>Conviene tener una para practicar en casa. Si todavía no tienes, puedes empezar las clases y recibir orientación para elegir tu primera guitarra.</p></details>
     <details><summary>¿Cómo se paga?</summary><p>Los detalles del pago se acuerdan directamente con Samuel al reservar. Es sencillo y sin complicaciones.</p></details>
+    <details><summary>Soy alumno de clase semanal, ¿cómo reservo mi hora?</summary><p>En la sección "¿Ya tienes tu clase semanal?" de esta página está el calendario: elige el día y la hora de tu clase de la semana y queda reservada al instante, sin escribir mensajes.</p></details>
     <details><summary>¿Cómo reservo una clase?</summary><p>Pulsa "Agendar en el calendario" y elige un hueco libre, o escríbele por WhatsApp pulsando cualquier botón de la página. Eso es todo.</p></details>
   </div>
 </div></section>
@@ -350,7 +363,13 @@ Cal("init", "harish", {origin:"https://app.cal.com"});
 Cal.config = Cal.config || {};
 Cal.config.forwardQueryParams = true;
 
-Cal.ns.harish("ui", {"hideEventTypeDetails":false,"layout":"week_view"});
+  Cal.ns.harish("inline", {
+    elementOrSelector:"#my-cal-inline-harish",
+    config: {"layout":"week_view","useSlotsViewOnSmallScreen":"true"},
+    calLink: "clasesdeguitarraconsam/harish",
+  });
+
+  Cal.ns.harish("ui", {"hideEventTypeDetails":false,"layout":"week_view"});
 </script>
 
 <script>
