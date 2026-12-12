@@ -174,6 +174,7 @@ footer a{color:#E4D8CC}
     <p class="lede"><b>Clases particulares de guitarra con Samuel</b> para principiantes y avanzados. Clase suelta por 60 ₪ o pack de 4 clases por 200 ₪. Reservas con un mensaje de WhatsApp, sin compromiso.</p>
     <div class="cta-row">
       <a class="btn" data-wa="main" href="https://wa.me/972539218966" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar por WhatsApp</a>
+      <a class="btn w" href="#" data-cal-link="clasesdeguitarraconsam/harish" data-cal-namespace="harish" data-cal-config='{"layout":"week_view","useSlotsViewOnSmallScreen":"true"}'>Agendar en línea</a>
       <a class="btn ghost" href="#precios">Ver precios</a>
     </div>
     <ul class="proof">
@@ -269,7 +270,7 @@ footer a{color:#E4D8CC}
     <details><summary>Soy principiante total, ¿es para mí?</summary><p>Sí. La mayoría de los alumnos empieza desde cero. En la primera clase aprendes a sujetar la guitarra y tocas tus primeros acordes.</p></details>
     <details><summary>¿Necesito tener mi propia guitarra?</summary><p>Conviene tener una para practicar en casa. Si todavía no tienes, puedes empezar las clases y recibir orientación para elegir tu primera guitarra.</p></details>
     <details><summary>¿Cómo se paga?</summary><p>Los detalles del pago se acuerdan directamente por WhatsApp al reservar la clase. Es sencillo y sin complicaciones.</p></details>
-    <details><summary>¿Cómo reservo una clase?</summary><p>Pulsa cualquiera de los botones de WhatsApp de la página. Se abre un mensaje ya escrito y acuerdas el horario. Eso es todo.</p></details>
+    <details><summary>¿Cómo reservo una clase?</summary><p>Tienes dos opciones: pulsar "Agendar en línea" y elegir un hueco libre en el calendario, o escribir por WhatsApp pulsando cualquiera de los botones de la página. En ambos casos acordamos el horario enseguida.</p></details>
   </div>
 </div></section>
 
@@ -277,6 +278,7 @@ footer a{color:#E4D8CC}
   <h2>Tu primer acorde empieza con un mensaje.</h2>
   <p>Clase suelta 60 ₪ · Pack de 4 clases 200 ₪</p>
   <a class="btn" data-wa="main" href="https://wa.me/972539218966" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>Reservar por WhatsApp</a>
+  <a class="btn w" href="#" data-cal-link="clasesdeguitarraconsam/harish" data-cal-namespace="harish" data-cal-config='{"layout":"week_view","useSlotsViewOnSmallScreen":"true"}'>Agendar en línea</a>
 </div></section>
 </main>
 
@@ -290,6 +292,15 @@ footer a{color:#E4D8CC}
   <a class="a2" data-wa="pack" href="https://wa.me/972539218966" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-music"/></svg>Pack · 200 ₪</a>
   <a class="a3" href="#precios">Precios</a>
 </div>
+
+<script type="text/javascript">
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+Cal("init", "harish", {origin:"https://app.cal.com"});
+Cal.config = Cal.config || {};
+Cal.config.forwardQueryParams = true;
+
+Cal.ns.harish("ui", {"hideEventTypeDetails":false,"layout":"week_view"});
+</script>
 
 <script>
 const PHONE='972539218966';
